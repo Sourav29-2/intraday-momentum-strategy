@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+
+# Keep the committed synthetic demo dataset & sample results (so the repo is
+# runnable/showcasable on GitHub without any setup) but ignore any large
+# real-data pulls a user generates locally via data_fetcher.py.
+data/*_real_*.csv
